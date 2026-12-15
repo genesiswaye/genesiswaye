@@ -11,14 +11,14 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=20&pause=1200&color=C3B1E1&center=true&vCenter=true&width=600&lines=🤖+teaching+little+robots+to+find+their+way;🪐+dreaming+about+planetary+rovers;🚀+shipping+one+tiny+project+at+a+time;🌙+fueled+by+curiosity+(and+tea)" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C3B1E1&center=true&vCenter=true&width=600&lines=teaching+little+robots+to+find+their+way;dreaming+about+planetary+rovers;shipping+one+tiny+project+at+a+time;fueled+by+curiosity+and+tea" alt="Typing intro" />
 
 </div>
 
 ```
         .---.          ✦         ·        ✧
-       ( o o )   < beep boop! welcome to my corner of the galaxy
-        \ ^ /         ·      🪐          ✦
+       ( ^ ^ )   < beep boop! welcome to my corner of the galaxy
+        \ ‿ /         ·      🪐          ✦
        /|___|\                 ·
       / |   | \    ✧        🚀        ·
         /   \             ·
