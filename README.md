@@ -26,7 +26,7 @@
 
 ### 🌌 about me
 - 🎓 First Class Computer Engineering graduate from Covenant University, with a CGPA of **4.71/5.0** ⭐
-- 🤖 I love robotics, ML and AI, especially robots that have to work out **where they are**, **what they're looking at**, and **how to get to their destination autonomously**
+- 🤖 I love ML/AI and robots, especially robots that have to work out **where they are**, **what they're looking at**, and **how to get to their destination autonomously**
 - 🛰️ I want to help rovers explore other planets, so a lot of my projects will be related to that
 - 🔧 Learning DIY electronics, one sensor at a time
 - 📍 Edo, Nigeria 🇳🇬
