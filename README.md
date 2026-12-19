@@ -7,7 +7,7 @@
 -->
 
 <!-- Starry banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d2e,50:3b2a6b,100:c3b1e1&height=200&section=header&text=hi%20there,%20I'm%20Genesis%20✨&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=robots%20%C2%B7%20machine%20learning%20%C2%B7%20outer%20space&descSize=16&descAlignY=58" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d2e,50:3b2a6b,100:c3b1e1&height=200&section=header&text=Hi%20there,%20I'm%20Genesis%20✨&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Robots%20%C2%B7%20Machine%20learning%20%C2%B7%20Outer%20space&descSize=16&descAlignY=58" width="100%" alt="banner" />
 
 <div align="center">
 
@@ -17,7 +17,7 @@
 
 ```
         .---.          ✦         ·        ✧
-       ( ^ ^ )   < beep boop! welcome to my corner of the galaxy
+       ( ^ ^ )   < Welcome to my corner of the galaxy>
         \ ‿ /         ·      🪐          ✦
        /|___|\                 ·
       / |   | \    ✧        🚀        ·
@@ -27,7 +27,7 @@
 ### 🌌 about me
 - 🎓 First Class Computer Engineering graduate from Covenant University, with a CGPA of **4.71/5.0** ⭐
 - 🤖 I love robotics, ML and AI, especially robots that have to work out **where they are**, **what they're looking at**, and **how to get to their destination autonomously**
-- 🛰️ I dream about rovers on other planets, so a lot of my projects end up there, exploring and finding things humans don't know of yet
+- 🛰️ I want to help rovers explore other planets, so a lot of my projects will be related to that
 - 🔧 Learning DIY electronics, one sensor at a time
 - 📍 Edo, Nigeria 🇳🇬
 
